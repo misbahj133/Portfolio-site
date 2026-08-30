@@ -7,10 +7,6 @@ import {
   AreaChart, Area, XAxis, ResponsiveContainer, Tooltip
 } from "recharts";
 
-/* ------------------------------------------------------------------ */
-/*  Data                                                               */
-/* ------------------------------------------------------------------ */
-
 const revenueTrend = [
   { m: "Dec", v: 24 }, { m: "Jan", v: 19 }, { m: "Feb", v: 21 },
   { m: "Mar", v: 26 }, { m: "Apr", v: 23 }, { m: "May", v: 28 },
@@ -56,10 +52,6 @@ const devSkills = [
   "JavaScript", "React", "Node.js", "Express",
   "REST APIs", "MongoDB / SQL", "Git", "HTML / CSS",
 ];
-
-/* ------------------------------------------------------------------ */
-/*  Small building blocks                                              */
-/* ------------------------------------------------------------------ */
 
 function useReveal() {
   const ref = useRef(null);
@@ -107,10 +99,6 @@ function SectionLabel({ children }) {
   );
 }
 
-/* ------------------------------------------------------------------ */
-/*  Signature element: chart-to-bracket mark                          */
-/* ------------------------------------------------------------------ */
-
 function SignatureMark() {
   return (
     <svg viewBox="0 0 240 60" className="w-40 sm:w-56" style={{ overflow: "visible" }}>
@@ -127,10 +115,6 @@ function SignatureMark() {
     </svg>
   );
 }
-
-/* ------------------------------------------------------------------ */
-/*  Main                                                               */
-/* ------------------------------------------------------------------ */
 
 export default function Portfolio() {
   return (
@@ -151,7 +135,6 @@ export default function Portfolio() {
         a { text-decoration:none; }
       `}</style>
 
-      {/* NAV */}
       <header className="max-w-5xl mx-auto px-6 sm:px-10 pt-8 flex items-center justify-between">
         <span className="mono text-sm tracking-widest" style={{ color: "#9FB8B4" }}>
           MJ / PORTFOLIO
@@ -164,7 +147,6 @@ export default function Portfolio() {
         </nav>
       </header>
 
-      {/* HERO */}
       <section className="max-w-5xl mx-auto px-6 sm:px-10 pt-20 pb-24">
         <Reveal>
           <SignatureMark />
@@ -205,15 +187,14 @@ export default function Portfolio() {
         </Reveal>
       </section>
 
-      {/* WORK — DATA ANALYTICS */}
       <section id="work" className="max-w-5xl mx-auto px-6 sm:px-10 py-16">
         <Reveal>
           <SectionLabel>Data Analytics Projects</SectionLabel>
         </Reveal>
 
-        <Reveal delay={80}>
+        <Reveal delay={70}>
           <div
-            className="rounded-lg p-6 sm:p-8 mb-10 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+            className="rounded-lg p-6 sm:p-8 mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
             style={{ background: "#15302C", border: "1px solid #2A3E3D" }}
           >
             <div>
@@ -225,11 +206,35 @@ export default function Portfolio() {
               </p>
             </div>
             <a
-              href="#"
+              href="https://drive.google.com/file/d/1U7S3fawaAuAO885gunU7SYw6rvWEAQny/view?usp=sharing"
+              target="_blank" rel="noreferrer"
               className="mono text-xs px-4 py-2.5 rounded-sm inline-flex items-center gap-2 shrink-0"
               style={{ background: "#4FB8A6", color: "#0F1E1C" }}
             >
-              [ https://drive.google.com/file/d/1U7S3fawaAuAO885gunU7SYw6rvWEAQny/view?usp=sharing ] <ArrowUpRight size={12} />
+              VIEW REPORT <ArrowUpRight size={12} />
+            </a>
+          </div>
+        </Reveal>
+
+        <Reveal delay={90}>
+          <div
+            className="rounded-lg p-6 sm:p-8 mb-10 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+            style={{ background: "#15302C", border: "1px solid #2A3E3D" }}
+          >
+            <div>
+              <span className="mono text-xs" style={{ color: "#D4A24E" }}>LINKEDIN ANNOUNCEMENT</span>
+              <p className="display text-lg mt-1">NeuroFive Internship — Task Completion</p>
+              <p className="text-sm mt-1 max-w-md" style={{ color: "#C9D6D3" }}>
+                Announcement post covering all completed internship tasks.
+              </p>
+            </div>
+            <a
+              href="https://lnkd.in/p/diezrwrA"
+              target="_blank" rel="noreferrer"
+              className="mono text-xs px-4 py-2.5 rounded-sm inline-flex items-center gap-2 shrink-0"
+              style={{ background: "#4FB8A6", color: "#0F1E1C" }}
+            >
+              VIEW POST <ArrowUpRight size={12} />
             </a>
           </div>
         </Reveal>
@@ -307,7 +312,6 @@ export default function Portfolio() {
         </div>
       </section>
 
-      {/* WORK — FULL STACK */}
       <section className="max-w-5xl mx-auto px-6 sm:px-10 py-16">
         <Reveal>
           <SectionLabel>Full-Stack Projects</SectionLabel>
@@ -334,16 +338,19 @@ export default function Portfolio() {
               ))}
             </div>
             <div className="flex flex-wrap gap-4 mt-5">
-              <a href="#" className="mono text-xs px-4 py-2.5 rounded-sm inline-flex items-center gap-2"
-                 style={{ background: "#4FB8A6", color: "#0F1E1C" }}>
-                [ ADD GITHUB REPO LINK ] <ArrowUpRight size={12} />
+              <a
+                href="https://github.com/misbahj133/pricepulse"
+                target="_blank" rel="noreferrer"
+                className="mono text-xs px-4 py-2.5 rounded-sm inline-flex items-center gap-2"
+                style={{ background: "#4FB8A6", color: "#0F1E1C" }}
+              >
+                VIEW ON GITHUB <ArrowUpRight size={12} />
               </a>
             </div>
           </div>
         </Reveal>
       </section>
 
-      {/* EXPERIENCE */}
       <section id="experience" className="max-w-5xl mx-auto px-6 sm:px-10 py-16">
         <Reveal>
           <SectionLabel>Experience</SectionLabel>
@@ -367,11 +374,11 @@ export default function Portfolio() {
         <Reveal delay={160}>
           <div className="flex flex-col sm:flex-row gap-6 sm:gap-10 mt-10">
             <div className="mono text-xs shrink-0" style={{ color: "#9FB8B4", minWidth: "110px" }}>
-              [ ADD DATES ]
+              JUL 2023 – JUN 2026
             </div>
             <div>
               <h3 className="display text-xl font-medium">Teacher</h3>
-              <p className="text-sm mt-1" style={{ color: "#D4A24E" }}>[ Add school / institution name ]</p>
+              <p className="text-sm mt-1" style={{ color: "#D4A24E" }}>Al Qayyum Science Academy</p>
               <p className="text-sm mt-3 max-w-lg" style={{ color: "#C9D6D3" }}>
                 3 years teaching experience — built strong skills in breaking down complex
                 material clearly, structured planning, and communicating with varied audiences.
@@ -382,7 +389,6 @@ export default function Portfolio() {
         </Reveal>
       </section>
 
-      {/* SKILLS */}
       <section id="skills" className="max-w-5xl mx-auto px-6 sm:px-10 py-16">
         <Reveal>
           <SectionLabel>Skills</SectionLabel>
@@ -423,7 +429,6 @@ export default function Portfolio() {
         </div>
       </section>
 
-      {/* CONTACT */}
       <section id="contact" className="max-w-5xl mx-auto px-6 sm:px-10 py-20">
         <Reveal>
           <div
@@ -451,15 +456,15 @@ export default function Portfolio() {
                 className="inline-flex items-center gap-2 mono text-xs px-5 py-3 rounded-sm border transition-transform hover:-translate-y-0.5"
                 style={{ borderColor: "#3A4E4B", color: "#F1EFE7" }}
               >
-                <Mail size={14} /> [ ADD EMAIL ]
+                <Mail size={14} /> EMAIL ME
               </a>
               <a
-                href="https://github.com/misbahj133/PricePulse.git"
+                href="https://github.com/misbahj133"
                 target="_blank" rel="noreferrer"
                 className="inline-flex items-center gap-2 mono text-xs px-5 py-3 rounded-sm border transition-transform hover:-translate-y-0.5"
                 style={{ borderColor: "#3A4E4B", color: "#F1EFE7" }}
               >
-                <Github size={14} /> [ ADD GITHUB ]
+                <Github size={14} /> GITHUB
               </a>
             </div>
           </div>

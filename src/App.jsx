@@ -220,7 +220,7 @@ export default function Portfolio() {
               <span className="mono text-xs" style={{ color: "#D4A24E" }}>FULL WRITE-UP</span>
               <p className="display text-lg mt-1">Internship Data Analytics Submission</p>
               <p className="text-sm mt-1 max-w-md" style={{ color: "#C9D6D3" }}>
-                All 4 tasks in one document — cleaning pipeline, segmentation, hypothesis
+                All tasks in one document — cleaning pipeline, segmentation, hypothesis
                 testing, and forecasting — with full source code appendix.
               </p>
             </div>
@@ -229,7 +229,7 @@ export default function Portfolio() {
               className="mono text-xs px-4 py-2.5 rounded-sm inline-flex items-center gap-2 shrink-0"
               style={{ background: "#4FB8A6", color: "#0F1E1C" }}
             >
-              [ ADD PDF LINK ] <ArrowUpRight size={12} />
+              [ https://drive.google.com/file/d/1U7S3fawaAuAO885gunU7SYw6rvWEAQny/view?usp=sharing ] <ArrowUpRight size={12} />
             </a>
           </div>
         </Reveal>
@@ -337,10 +337,6 @@ export default function Portfolio() {
               <a href="#" className="mono text-xs px-4 py-2.5 rounded-sm inline-flex items-center gap-2"
                  style={{ background: "#4FB8A6", color: "#0F1E1C" }}>
                 [ ADD GITHUB REPO LINK ] <ArrowUpRight size={12} />
-              </a>
-              <a href="#" className="mono text-xs px-4 py-2.5 rounded-sm border inline-flex items-center gap-2"
-                 style={{ borderColor: "#2A3E3D", color: "#F1EFE7" }}>
-                [ ADD LIVE DEMO LINK ] <ArrowUpRight size={12} />
               </a>
             </div>
           </div>
@@ -451,14 +447,14 @@ export default function Portfolio() {
                 <Linkedin size={14} /> LINKEDIN <ArrowUpRight size={12} />
               </a>
               <a
-                href="mailto:your.email@example.com"
+                href="mailto:misbahjabeen133@gmail.com"
                 className="inline-flex items-center gap-2 mono text-xs px-5 py-3 rounded-sm border transition-transform hover:-translate-y-0.5"
                 style={{ borderColor: "#3A4E4B", color: "#F1EFE7" }}
               >
                 <Mail size={14} /> [ ADD EMAIL ]
               </a>
               <a
-                href="https://github.com/yourusername"
+                href="https://github.com/misbahj133/PricePulse.git"
                 target="_blank" rel="noreferrer"
                 className="inline-flex items-center gap-2 mono text-xs px-5 py-3 rounded-sm border transition-transform hover:-translate-y-0.5"
                 style={{ borderColor: "#3A4E4B", color: "#F1EFE7" }}
